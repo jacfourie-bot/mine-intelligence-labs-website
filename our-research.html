@@ -1,4 +1,60 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="The engineering philosophy and scientific approach behind Mine Intelligence Labs."><title>Our Research | Mine Intelligence Labs</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/mine-intelligence-logo.png" type="image/png"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Foundational and applied research toward a verifiable, general-purpose AI metallurgical process engineer. Explore our papers, capability specification, and research priorities."><title>Our Research | Mine Intelligence Labs</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/research.css"><link rel="icon" href="assets/mine-intelligence-logo.png" type="image/png"></head><body>
 <header><div class="nav"><a class="brand" href="index.html" aria-label="Mine Intelligence Labs home"><img class="mark" src="assets/mine-intelligence-logo.png" alt=""><span>MINE INTELLIGENCE<small>LABS</small></span></a><button class="menu" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu ☰</button><nav class="links" aria-label="Main navigation"><a href="index.html">Home</a><a href="investigation-workbench.html">Investigation Workbench</a><a href="applications.html">Applications</a><a href="our-research.html" class="active" aria-current="page">Our Research</a><a href="about.html">About &amp; Contact</a></nav></div></header>
-<main><section class="page-hero"><div class="wrap"><p class="eyebrow">Our Research</p><h1>Complex problems deserve <em>better methods.</em></h1><p class="intro">We are developing an integrated engineering methodology that brings specialist knowledge, advanced analytical methods, fit-for-purpose process models, and AI-driven reasoning together in one environment.</p></div></section></main>
+<main>
+  <section class="page-hero"><div class="wrap">
+    <p class="eyebrow">Our Research</p>
+    <h1>Complex problems deserve <em>better methods.</em></h1>
+    <div class="research-intro">
+      <p class="intro">Mine Intelligence Labs conducts foundational and applied research toward a verifiable, general-purpose AI metallurgical process engineer. Operating mineral processing plants are non-stationary, partially observable, and tightly coupled—combining shifting ore mineralogy, equipment wear, noisy slurry measurements, physical recycle loops, and active process control. Standard language models and black-box analytics are not built for these conditions.</p>
+      <p class="intro">Our research integrates domain-specific physical and chemical knowledge, explicit plant topology, causal inference, and multi-fidelity process simulation under strict epistemic guardrails—so every engineering conclusion can be inspected, challenged, and verified against physical conservation laws.</p>
+    </div>
+  </div></section>
+  <section class="section research-papers" aria-labelledby="papers-heading"><div class="wrap">
+    <h2 class="eyebrow" id="papers-heading">Foundational Papers &amp; Specifications</h2>
+    <div class="research-paper-list">
+      <article class="research-paper" aria-labelledby="public-paper-heading">
+        <p class="number">01 / Public Position Paper</p>
+        <div class="research-paper-copy">
+          <h3 id="public-paper-heading">What Does It Take to Build an AI Metallurgical Process Engineer?</h3>
+          <p class="research-subtitle"><em>A Human-Centric Capability Framework for Industrial Metallurgical Process Engineering</em></p>
+          <p>An accessible overview of why metallurgical process engineering resists generic AI tools, what capabilities an AI teammate requires across the plant lifecycle, how it must interact with human engineering teams, and how our first application—Investigation Workbench—grounds this long-term vision in auditable plant problem investigations.</p>
+          <a class="button outline" href="documents/ai-metallurgical-process-engineer-v1.pdf" download aria-label="Download PDF: What Does It Take to Build an AI Metallurgical Process Engineer?">Download PDF <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="research-paper" aria-labelledby="matrix-heading">
+        <p class="number">02 / Reference Specification</p>
+        <div class="research-paper-copy">
+          <h3 id="matrix-heading">The 40-Cell Working Capability Matrix</h3>
+          <p class="research-subtitle"><em>Ten Cognitive Faculties Across Four Engineering Lifecycle Domains</em></p>
+          <p>A structured reference specification adapting Google DeepMind’s ten-faculty cognitive framework across Plant Design, Plant Detailed Engineering, Plant Operations, and Plant Improvement &amp; Optimization. Designed as a shared scope and evaluation lens for mining leaders, metallurgists, and AI practitioners.</p>
+          <a class="button outline" href="documents/40-cell-capability-matrix-v1-3.pdf" download aria-label="Download PDF: The 40-Cell Working Capability Matrix">Download PDF <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="research-paper" aria-labelledby="technical-paper-heading">
+        <p class="number">03 / Technical Position Paper</p>
+        <div class="research-paper-copy">
+          <h3 id="technical-paper-heading">Towards a General Purpose AI-enabled Metallurgical Process Engineer</h3>
+          <p class="research-subtitle"><em>Formal Difficulty Classes, Cybernetic Control Loops, and the Tri-Layer World Model</em></p>
+          <p>Our technical research paper for AI researchers and engineering leaders. Translates metallurgical plant realities into formal AI problem classes, defines four computational reasoning regimes across the plant lifecycle, introduces a Value-of-Information engineering control loop, and advances our falsifiable architectural thesis around a multi-scale plant graph, multi-fidelity simulation, and a mechanistic scientific ontology.</p>
+          <a class="button outline" href="mailto:contact@mineintelligencelabs.com?subject=Request%20access%20to%20technical%20position%20paper" aria-label="Request access by email to the technical position paper">Request Access <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </div></section>
+  <section class="section alt research-priorities" aria-labelledby="priorities-heading"><div class="wrap">
+    <h2 class="eyebrow" id="priorities-heading">Future Research Priorities</h2>
+    <p class="lead">Moving from auditable plant investigations to a general-purpose AI process engineer requires solving several open scientific problems at the intersection of AI and process systems engineering:</p>
+    <ol class="research-priority-list">
+      <li><span class="number" aria-hidden="true">01 /</span><div><h3>Causal Inference in Cyclic, Controlled Plants</h3><p>Extending structural causal modeling to handle material and water recycle loops, variable residence times, unmeasured mineralogical confounders, and active Advanced Process Control (APC) feedback that masks underlying disturbances.</p></div></li>
+      <li><span class="number" aria-hidden="true">02 /</span><div><h3>Multi-Fidelity Model Binding &amp; Validity Envelopes</h3><p>Formally linking mechanistic unit-operation knowledge to simulations across multiple levels of fidelity—enabling the system to detect when a simplified model is operating outside its physical regime of validity and escalate automatically.</p></div></li>
+      <li><span class="number" aria-hidden="true">03 /</span><div><h3>Value of Information (VoI) &amp; Industrial Credit Assignment</h3><p>Formalizing engineering judgment under uncertainty—quantifying when to act versus when to acquire additional assays, surveys, or testwork—while separating episodic memory from causal belief updating in slow, confounded industrial environments.</p></div></li>
+      <li><span class="number" aria-hidden="true">04 /</span><div><h3>Non-Stationary Engineering Benchmarks</h3><p>Developing realistic, contamination-free evaluation suites that test complete, multi-step engineering assignments under ore shifts, equipment wear, sensor drift, and control saturation.</p></div></li>
+    </ol>
+  </div></section>
+  <section class="section research-collaboration" aria-labelledby="collaboration-heading"><div class="wrap">
+    <h2 class="eyebrow" id="collaboration-heading">Research Collaboration &amp; Talent</h2>
+    <p class="lead">We welcome collaboration with mine operators, metallurgists, university research groups, and researchers working at the intersection of extractive metallurgy, causal inference, scientific computing, and AI reasoning.</p>
+    <p class="lead">Contact us at <a href="mailto:contact@mineintelligencelabs.com">contact@mineintelligencelabs.com</a>.</p>
+  </div></section>
+</main>
 <footer class="footer"><div class="wrap"><div class="footer-top"><div><p class="eyebrow" style="color:#aad6a9">MINE INTELLIGENCE LABS</p><h2>Advancing the science of how minerals processing problems are solved.</h2><p>Research-driven engineering intelligence for complex processing challenges.</p></div><div class="footer-links"><a href="index.html">Home</a><a href="investigation-workbench.html">Investigation Workbench</a><a href="applications.html">Applications</a><a href="our-research.html">Our Research</a><a href="about.html">About &amp; Contact</a></div></div><div class="fine">© 2026 Mine Intelligence Labs · A research and development initiative of Mine Intelligence Group, Inc.</div></div></footer><script src="assets/site.js"></script></body></html>
